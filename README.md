@@ -11,8 +11,7 @@ Kelas: T1-__ | Kelompok: __
 | Nama | NIM | Akun GitHub | Fitur / bagian kode yang dikerjakan | Pull Request utama |
 |------|-----|-------------|-------------------------------------|--------------------|
 | Ahmad Zidan Fathurrahman | 263140707111005 | [@zidan127-ridertime](https://github.com/zidan127-ridertime) | Setup repo, BLOK 1-2 (tipe data, seed, fungsi bantu), BLOK 7 (menu utama), Create dan validasi | (isi link PR) |
-| `<Nama Anggota 2>` | `<NIM>` | `@<username2>` | Read (semua dan detail), Update, flowchart, laporan Bab I-II | (isi link PR) |
-| `<Nama Anggota 3>` | `<NIM>` | `@<username3>` | Delete, Search, ringkasan, README, laporan Bab III | (isi link PR) |
+
 
 > Hapus baris anggota ke-3 jika tim hanya 2 orang. Perbarui tabel ini setiap progress.
 
