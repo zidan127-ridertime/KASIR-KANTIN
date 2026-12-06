@@ -1,0 +1,7 @@
+# Folder dependensi (wajib diabaikan)
+node_modules/
+# Hasil kompilasi TypeScript
+dist/
+# File log dan sistem
+*.log
+.DS_Store

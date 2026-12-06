@@ -1,0 +1,19 @@
+{
+  "name": "kasir-kantin-console",
+  "version": "1.0.0",
+  "description": "Aplikasi console TypeScript: Kasir Kantin (CRUD + Search) - UAS Pemrograman Dasar",
+  "main": "dist/index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
